@@ -1,0 +1,1 @@
+This document explains the simulation workflow of CARLsim4 to leverage multiple Graphics Processing Units (GPUs).
